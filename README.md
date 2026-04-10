@@ -32,11 +32,12 @@ Most modern Linux distributions (Arch, Ubuntu, Fedora, Debian) use `systemd`. To
 systemctl --user enable --now syncthing.service
 ```
 
-For Windows, it is highly recommended to use SyncTrayzor. It provides a tray icon and handles the Syncthing binary in the background automatically.
+### 2. Windows 
+It is highly recommended to use SyncTrayzor. It provides a tray icon and handles the Syncthing binary in the background automatically.
 After installing via winget or the installer, simply launch SyncTrayzor.
 It will automatically open the Web UI inside the application window.
 
-### 2. Accessing the Web Dashboard 🌐
+### 3. Accessing the Web Dashboard 🌐
 
 If you are using SyncTrayzor on Windows, the UI is built right into the app window. But if you are on Linux or running the bare Syncthing background service, you control everything through your web browser. 
 
@@ -45,7 +46,7 @@ Once the service is running, open your favorite browser and go to:
 
 *Note: On your very first visit, it might ask if you want to set up a username and password. If you are only accessing this on your own private home network, you can skip it. If you're on a laptop on public Wi-Fi, it's a good idea to set one up!*
 
-### 3. Introducing the Devices (Pairing)
+### 4. Introducing the Devices (Pairing)
 
 Right now, your laptop and desktop are both running Syncthing, but they are painfully unaware of each other's existence. Let's fix that.
 
@@ -55,7 +56,7 @@ Right now, your laptop and desktop are both running Syncthing, but they are pain
 4. Paste that massive string of characters into Device A, give it a cute recognizable name (like "Big-Chungus-Desktop"), and hit save.
 5. Within a minute or two, Device B will get a pop-up saying "Hey, [Device A] wants to connect." Accept it! 🤝
 
-### 4. Adding the Folder (The whole point of this repo)
+### 5. Adding the Folder (The whole point of this repo)
 
 By default, Syncthing creates a "Default Folder" (usually `~/Sync`). You can use this, or you can add your own custom folders. 
 
